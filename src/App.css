@@ -1,0 +1,11 @@
+ul {
+  width: 200px;
+  list-style-type: none;
+}
+
+ul > li {
+  padding: 10px;
+  border: 1.3px solid rgb(18, 106, 140);
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
